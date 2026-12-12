@@ -1,15 +1,15 @@
 === AMBIENTE ===
-Data UTC: Fri Dec 11 20:31:57 UTC 2026
+Data UTC: Sat Dec 12 10:49:49 UTC 2026
 RUN_MODE: check
 Event:    schedule
 Force in: 
-SHA:      08f83bf613095bbcb607ce93a05e5aa70a602ff3
+SHA:      3883b1d016915eea9e5deb618f9bd4ce122426f2
 === EXECUÇÃO ===
-⏰ Janela aberta (atual: 20:00 UTC ≥ pico: 07:00 UTC) e ainda não enviou hoje. Rodando.
+⏰ Janela aberta (atual: 10:00 UTC ≥ pico: 07:00 UTC) e ainda não enviou hoje. Rodando.
 🔍 Resolvendo @CoinBureau...
    ✓ Coin Bureau: 1 vídeo(s) (últimas 24h)
 🔍 Resolvendo @AltcoinDaily...
-   ✓ Altcoin Daily: 1 vídeo(s) (últimas 24h)
+   ✓ Altcoin Daily: 2 vídeo(s) (últimas 24h)
 🔍 Resolvendo @IntoTheCryptoverse...
    ⚠️  Canal @IntoTheCryptoverse não encontrado.
 🔍 Resolvendo @cryptobantergroup...
