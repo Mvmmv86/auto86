@@ -1,9 +1,9 @@
 === AMBIENTE ===
-Data UTC: Mon Dec 21 00:56:16 UTC 2026
+Data UTC: Mon Dec 21 06:39:50 UTC 2026
 RUN_MODE: check
 Event:    schedule
 Force in: 
-SHA:      33f00a394462e5465d4bd3a91a1116c7b0878d25
+SHA:      cfc3f951e803dafac59fae3d72a9d261d8c7d1a3
 === EXECUÇÃO ===
-⏭️  Antes do pico (atual: 00:00 UTC, pico: 07:00 UTC). Aguardando.
+⏭️  Antes do pico (atual: 06:00 UTC, pico: 07:00 UTC). Aguardando.
 === EXIT_CODE=0 ===
