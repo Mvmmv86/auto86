@@ -1,11 +1,11 @@
 === AMBIENTE ===
-Data UTC: Tue Dec 29 18:24:06 UTC 2026
+Data UTC: Tue Dec 29 23:59:24 UTC 2026
 RUN_MODE: check
 Event:    schedule
 Force in: 
-SHA:      47d6a6f8840d2896cbd1e622c8a3fd9421012379
+SHA:      1f149feda373d35c70d32bd8bdd4943688d826f0
 === EXECUÇÃO ===
-⏰ Janela aberta (atual: 18:00 UTC ≥ pico: 01:00 UTC) e ainda não enviou hoje. Rodando.
+⏰ Janela aberta (atual: 23:00 UTC ≥ pico: 01:00 UTC) e ainda não enviou hoje. Rodando.
 🔍 Resolvendo @CoinBureau...
    ✓ Coin Bureau: 2 vídeo(s) (últimas 24h)
 🔍 Resolvendo @AltcoinDaily...
@@ -15,7 +15,7 @@ SHA:      47d6a6f8840d2896cbd1e622c8a3fd9421012379
 🔍 Resolvendo @cryptobantergroup...
    ✓ Crypto Banter: 1 vídeo(s) (últimas 24h)
 🔍 Resolvendo @DataDash...
-   ✓ DataDash: 1 vídeo(s) (últimas 24h)
+   ✓ DataDash: 5 vídeo(s) (vídeos mais recentes)
 📤 Enviando email...
    from: onboarding@resend.dev
    to:   marcusvmoraes86@gmail.com, paulabscrok@gmail.com, gfvsoares@gmail.com
